@@ -1,0 +1,26 @@
+// Source code is decompiled from a .class file using FernFlower decompiler.
+import java.awt.Component;
+import javax.swing.JFrame;
+
+public class App {
+   public App() {
+   }
+
+   public static void main(String[] args) throws Exception {
+      int rowCount = 21;
+      int colCount = 19;
+      int tileSize = 32;
+      int BoardWidth = colCount * tileSize;
+      int BoardHeight = rowCount * tileSize;
+      JFrame frame = new JFrame("Pac Man");
+      frame.setVisible(true);
+      frame.setLocationRelativeTo((Component)null);
+      frame.setResizable(false);
+      frame.setSize(BoardWidth, BoardHeight);
+      frame.setDefaultCloseOperation(3);
+      PacMan pacmanGame = new PacMan();
+      frame.add(pacmanGame);
+      frame.pack();
+      frame.setVisible(true);
+   }
+}
